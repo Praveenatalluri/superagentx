@@ -6,10 +6,10 @@ icon: 'github'
 GitHub is a leading platform for hosting and collaborating on code repositories. It provides developers with tools for version control, CI/CD workflows, and collaboration across teams.
 The **GitHubHandler** allows secure integration with the GitHub API using a personal access token. It enables governance, risk, and compliance (GRC) data collection, such as repository metadata, MFA checks, and other organizational details.
 
-
 ## Example
 
 To create the `GitHubHandler` object with the GitHub credentials:
+
 The `GitHubHandler` connects to the GitHub API using an access token and base URL. It enables seamless interaction with repositories, users, and organizational data.
 
 ```python
@@ -21,6 +21,7 @@ github_handler = GitHubHandler(
     github_token=os.getenv("GITHUB_TOKEN")
 )
 ```
+
 **Fetch All Pages:** <br />
 The fetch_all_pages method retrieves data across paginated GitHub API responses, such as repositories, branches, pull requests, or secrets.
 url = f"{github_handler.api_base_url}/user/repos"
